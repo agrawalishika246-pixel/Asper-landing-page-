@@ -62,3 +62,30 @@ The website is fully responsive and optimized for:
 Desktop 💻
 Tablet 📱
 Mobile 📲
+
+🚀 How to Run Locally-
+Clone the repository:
+git clone https://github.com/agrawalishika246-pixel/asper-landing-page.git
+
+Open the project folder:
+cd asper-landing-page
+
+Open index.html in your browser
+(No server or build tools required)
+
+🎯 Key Learning Outcomes
+DOM manipulation using JavaScript
+Responsive design without frameworks
+Dynamic data rendering
+UI/UX improvements using CSS animations
+Theme management using CSS variables
+
+🏁 Conclusion
+This project demonstrates the ability to:
+Build responsive layouts
+Handle dynamic data rendering
+Implement interactive UI features
+Follow clean code practices using core web technologies
+
+👩‍💻 Author
+Ishika Agrawal
